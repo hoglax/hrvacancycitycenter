@@ -4,7 +4,8 @@ N:Буглова;Яна;Олеговна;;
 FN:Буглова Яна Олеговна
 ORG:Агентство недвижимости «Сити-Центр»
 TITLE:HR-маркетолог
-TEL;TYPE=WORK,CELL:+79066787240
+TEL;TYPE=WORK,VOICE,PREF:+79066701754
+TEL;TYPE=CELL:+79066787240
 EMAIL;TYPE=WORK,PREF:buglova@city-vrn.com
 EMAIL;TYPE=INTERNET:iana.sher.03@bk.ru
 ADR;TYPE=WORK:;;ул. 40 лет Октября\, 8;Воронеж;;;Рос
