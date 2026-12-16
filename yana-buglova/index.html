@@ -167,14 +167,14 @@ footer{padding:27px 0 40px;background:#090a0d;color:#99939b}.footer-inner{displa
 .book-author{font-size:14px;line-height:1.5;max-width:130px;position:relative;z-index:1}
 .book-cover h4{margin:0;font-size:clamp(20px,2vw,29px);line-height:1.15;font-weight:700;letter-spacing:-.045em;position:relative;z-index:1;overflow-wrap:anywhere}
 .book-murakami{background:#e8e1d7;color:#33232e}
-.book-murakami h4{font-family:Georgia,serif;font-size:clamp(42px,5vw,70px);font-weight:400;letter-spacing:-.06em}
+.book-murakami h4,.book-zamyatin h4{font-family:Georgia,serif;font-size:clamp(42px,5vw,70px);font-weight:400;letter-spacing:-.06em}
 .book-murakami .book-art{position:absolute;width:85%;aspect-ratio:1;border:1px solid #a25469;border-radius:50%;right:-18%;top:24%;box-shadow:-25px 0 0 -1px #e8e1d7,-26px 0 0 0 #a25469;opacity:.7}
 .book-dracula{background:linear-gradient(150deg,#63203c,#27101f);color:#f3dfd8}
 .book-dracula .book-art{position:absolute;width:85px;height:120px;border:1px solid #e8cba76b;border-radius:50% 50% 0 0;right:22px;top:24%;transform:rotate(-17deg)}
-.book-frankenstein{background:linear-gradient(145deg,#2c4842,#152a29);color:#e3e3ce}
-.book-frankenstein .book-art{position:absolute;left:22%;right:22%;top:27%;height:34%;border:1px solid #e0d9aa70;transform:skewY(-18deg)}
-.book-corelli{background:#c9b394;color:#302127}
-.book-corelli .book-art{position:absolute;width:110px;aspect-ratio:1;border:1px solid #713a4d75;right:-12px;top:24%;transform:rotate(45deg)}
+.book-zamyatin{background:linear-gradient(145deg,#2c4842,#152a29);color:#e3e3ce}
+.book-zamyatin .book-art{position:absolute;left:22%;right:22%;top:27%;height:34%;border:1px solid #e0d9aa70;transform:skewY(-18deg)}
+.book-rio{background:#c9b394;color:#302127}
+.book-rio .book-art{position:absolute;width:110px;aspect-ratio:1;border:1px solid #713a4d75;right:-12px;top:24%;transform:rotate(45deg)}
 .book-king{background:linear-gradient(150deg,#35333f,#13161e);color:#e7d8d1}
 .book-king .book-art{position:absolute;left:24%;right:24%;top:27%;height:34%;border:1px solid #bca3ab8a;clip-path:polygon(0 100%,0 35%,50% 0,100% 35%,100% 100%);background:linear-gradient(90deg,transparent 47%,#bca3ab50 48%,#bca3ab50 50%,transparent 51%)}
 .personal-art{display:grid;grid-template-columns:.7fr 1.3fr;gap:45px;padding-top:34px;margin-top:48px;border-top:1px solid #ffffff29}
@@ -190,7 +190,7 @@ footer{padding:27px 0 40px;background:#090a0d;color:#99939b}.footer-inner{displa
 .closing-note blockquote{margin:0 auto;max-width:1120px}
 .closing-note p{font-size:clamp(28px,3.8vw,54px);line-height:1.3;font-weight:500;letter-spacing:-.045em}
 .closing-note .serif{color:#e4b3c9}
-@media(max-width:1100px){.book-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}.book-cover{min-height:300px}.book-cover h4{font-size:clamp(20px,2.6vw,29px)}.book-murakami h4{font-size:70px}}
+@media(max-width:1100px){.book-shelf{grid-template-columns:repeat(3,minmax(0,1fr))}.book-cover{min-height:300px}.book-cover h4{font-size:clamp(20px,2.6vw,29px)}.book-murakami h4,.book-zamyatin h4{font-size:70px}}
 @media(min-width:681px) and (max-width:900px){header.site-header{gap:12px;padding-left:17px}.header-links{gap:12px}.header-cta{padding:11px 15px}}
 @media(max-width:680px){
  .personal{padding:85px 0}
@@ -201,14 +201,14 @@ footer{padding:27px 0 40px;background:#090a0d;color:#99939b}.footer-inner{displa
  .book-shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
  .book-cover{padding:22px 18px;min-height:275px}
  .book-cover h4{font-size:24px}
- .book-murakami h4{font-size:60px}
+ .book-murakami h4,.book-zamyatin h4{font-size:60px}
  .personal-art{grid-template-columns:1fr;gap:20px;margin-top:35px;padding-top:28px}
  .personal-art h3{font-size:30px}
  .flip-scene{min-height:360px}
  .flip-back .contact-mini{font-size:14px;gap:9px}
  .closing-note{padding:55px 0 80px}
 }
-@media(max-width:480px){.book-shelf{grid-template-columns:1fr}.book-cover{aspect-ratio:auto;min-height:205px;padding:24px}.book-cover h4{font-size:30px;max-width:250px}.book-murakami h4{font-size:62px}.book-author{max-width:175px}.book-art{opacity:.55}}
+@media(max-width:480px){.book-shelf{grid-template-columns:1fr}.book-cover{aspect-ratio:auto;min-height:205px;padding:24px}.book-cover h4{font-size:30px;max-width:250px}.book-murakami h4,.book-zamyatin h4{font-size:62px}.book-author{max-width:175px}.book-art{opacity:.55}}
 </style>
 </head>
 <body>
@@ -276,13 +276,13 @@ footer{padding:27px 0 40px;background:#090a0d;color:#99939b}.footer-inner{displa
 <div class="meta reveal"><span>CHINA / 2023</span><span>INTERNATIONAL BUSINESS</span><span>YANCHENG INSTITUTE OF TECHNOLOGY</span></div>
 </div></section>
 <section class="personal" id="beyond-work" aria-labelledby="personal-title"><div class="wrap">
-<div class="personal-heading reveal"><div><p class="chapter">Личное</p><h2 id="personal-title" class="section-title">За пределами<br><span class="serif">работы.</span></h2></div><p class="personal-intro">На моей полке - Мураками, готика и мистика. А ещё я изучаю искусство и литературу: интересно разобраться в том, что зацепило.</p></div>
+<div class="personal-heading reveal"><div><p class="chapter">Личное</p><h2 id="personal-title" class="section-title">За пределами<br><span class="serif">работы.</span></h2></div><p class="personal-intro">На моей полке - Мураками, антиутопии, готика и мистика. А ещё я изучаю искусство и литературу: интересно разобраться в том, что зацепило.</p></div>
 <h3 class="books-title reveal">Моя книжная полка</h3>
 <ul class="book-shelf" aria-label="Любимые книги">
 <li class="reveal"><article class="book-cover book-murakami"><p class="book-author">Харуки Мураками</p><span class="book-art" aria-hidden="true"></span><h4>1Q84</h4></article></li>
 <li class="reveal"><article class="book-cover book-dracula"><p class="book-author">Брэм Стокер</p><span class="book-art" aria-hidden="true"></span><h4>Дракула</h4></article></li>
-<li class="reveal"><article class="book-cover book-frankenstein"><p class="book-author">Мэри Шелли</p><span class="book-art" aria-hidden="true"></span><h4>Франкенштейн</h4></article></li>
-<li class="reveal"><article class="book-cover book-corelli"><p class="book-author">Мария Корелли</p><span class="book-art" aria-hidden="true"></span><h4>Скорбь Сатаны</h4></article></li>
+<li class="reveal"><article class="book-cover book-zamyatin"><p class="book-author">Евгений Замятин</p><span class="book-art" aria-hidden="true"></span><h4>Мы</h4></article></li>
+<li class="reveal"><article class="book-cover book-rio"><p class="book-author">М. Л. Рио</p><span class="book-art" aria-hidden="true"></span><h4>Если бы мы были злодеями</h4></article></li>
 <li class="reveal"><article class="book-cover book-king"><p class="book-author">Стивен Кинг</p><span class="book-art" aria-hidden="true"></span><h4>Жребий Салема</h4></article></li>
 </ul>
 <div class="personal-art reveal"><h3>Ещё одно увлечение -<br><span class="serif">искусство.</span></h3><div><p>Сейчас изучаю искусствоведение в «Правом полушарии Интроверта». Хочу лучше понимать картины, художников и время, в котором они работали.</p><a href="#learning">Моё обучение</a></div></div>
