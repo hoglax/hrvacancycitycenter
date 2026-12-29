@@ -13,11 +13,10 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Яна Буглова | Люди - это главное</title>
 <style>
-@font-face{font-family:Manrope;src:url('assets/manrope-400.ttf') format('truetype');font-style:normal;font-weight:400;font-display:swap}
-@font-face{font-family:Manrope;src:url('assets/manrope-500.ttf') format('truetype');font-style:normal;font-weight:500;font-display:swap}
-@font-face{font-family:Manrope;src:url('assets/manrope-600.ttf') format('truetype');font-style:normal;font-weight:600;font-display:swap}
-@font-face{font-family:Manrope;src:url('assets/manrope-700.ttf') format('truetype');font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:Manrope;src:url('assets/manrope-800.ttf') format('truetype');font-style:normal;font-weight:800;font-display:swap}
+@font-face{font-family:Prata;src:url('assets/prata-regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Alegreya Sans';src:url('assets/alegreya-sans-regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Alegreya Sans';src:url('assets/alegreya-sans-bold.woff2') format('woff2');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'Alegreya Sans';src:url('assets/alegreya-sans-italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:swap}
 :root{--bg:#090a0d;--text:#f5f2ed;--mute:#b8b5b9;--wine:#651c3a;--wine2:#b85777;--gold:#e4cc98;--cream:#f4eee8;--ink:#181519}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
@@ -209,6 +208,56 @@ footer{padding:27px 0 40px;background:#090a0d;color:#99939b}.footer-inner{displa
  .closing-note{padding:55px 0 80px}
 }
 @media(max-width:480px){.book-shelf{grid-template-columns:1fr}.book-cover{aspect-ratio:auto;min-height:205px;padding:24px}.book-cover h4{font-size:30px;max-width:250px}.book-murakami h4,.book-zamyatin h4{font-size:62px}.book-author{max-width:175px}.book-art{opacity:.55}}
+
+:root{--font-body:'Alegreya Sans',Arial,sans-serif;--font-display:Prata,Georgia,serif}
+body{font-family:var(--font-body);font-size:18px}
+.hero h1,.section-title,.statement h2,.skill-card h3,.event h3,.learning-card h3,.credentials h3,.personal-art h3,.books-title,.flip-back h3,.final h2,.closing-note p{font-family:var(--font-display);font-weight:400;letter-spacing:-.025em}
+.hero h1{font-size:clamp(66px,10vw,156px);line-height:1.04;letter-spacing:-.04em}
+.serif,.hero h1 em,.statement h2 em,.final h2 em{font-family:var(--font-body);font-weight:400;font-style:italic;letter-spacing:-.025em}
+.hero h1 em{font-size:1.04em;letter-spacing:-.035em}
+.brand-sigil,.sculpt-letter,.learning-card .big-num,.book-murakami h4,.book-zamyatin h4{font-family:var(--font-body);font-style:italic;font-weight:400}
+.section-title{font-size:clamp(44px,6.6vw,92px);line-height:1.09}
+.statement h2{font-size:clamp(38px,5.8vw,83px);line-height:1.2}
+.skill-card h3{font-size:clamp(30px,3.3vw,48px);line-height:1.14}
+.event h3{font-size:clamp(28px,3vw,42px);line-height:1.16}
+.learning-card h3{font-size:clamp(30px,3.6vw,47px);line-height:1.16}
+.personal-art h3{font-size:clamp(28px,3vw,40px);line-height:1.2}
+.hero-sub,.statement p,.skills-lead p,.skills .skill-card p,.event p,.learning-note,.learning-card p,.credentials .details,.world p,.personal-intro,.personal-art p,.card-intro{font-size:clamp(18px,1.35vw,21px);line-height:1.6}
+.skills .skill-top{font-size:16px;letter-spacing:.08em}
+.chapter{font-size:12px;letter-spacing:.16em}
+.brand{font-size:14px;letter-spacing:.03em}
+.header-links a{font-size:15px}
+.pill,.header-cta,.flip-control{font-size:16px}
+.credentials .degree{font-size:21px;letter-spacing:-.01em}
+.credentials .degree span{font-size:15px}
+.credentials .year{font-size:13px}
+.flip-front strong{font-family:var(--font-display);font-weight:400;letter-spacing:-.03em;line-height:1.1}
+.flip-front strong em{font-family:var(--font-body);font-weight:400;font-style:italic}
+.flip-back p,.flip-back .contact-mini,.phone-entry .phone-label{font-size:16px}
+.contact-line a,.contact-line span{font-size:clamp(19px,2vw,26px)}
+.contact-line small{font-size:13px}
+.closing-note p{line-height:1.4}
+@media(min-width:681px) and (max-width:900px){.header-links a{font-size:14px}.header-cta{font-size:14px}.brand{font-size:12px}}
+@media(max-width:900px){.learning-cards{grid-template-columns:1fr}}
+@media(max-width:680px){
+ header.site-header{gap:9px;padding-left:12px;padding-right:10px}
+ .hero h1{font-size:clamp(56px,15.5vw,98px);line-height:1.04;letter-spacing:-.035em}
+ .section-title,.personal .section-title{font-size:clamp(40px,10vw,66px);line-height:1.12}
+ .header-links a{font-size:16px}
+ .header-cta{font-size:14px}
+ .brand{font-size:12px}
+ .learning-card h3{font-size:clamp(24px,6.6vw,34px)}
+ .credentials .degree{font-size:19px}
+ .credentials .degree span{font-size:14px}
+ .credentials .year{font-size:12px;letter-spacing:.04em}
+ .flip-face{padding:22px}
+ .flip-back h3{font-size:27px}
+ .flip-back p,.flip-back .contact-mini,.phone-entry .phone-label{font-size:15px}
+ .flip-back .contact-mini{gap:10px}
+ .final h2{font-size:clamp(45px,11vw,74px);line-height:1.1}
+ .closing-note p{font-size:clamp(27px,6.8vw,39px);line-height:1.4}
+}
+@media(max-width:380px){.learning-card{padding-inline:18px}.learning-card h3{font-size:23.5px}}
 </style>
 </head>
 <body>
